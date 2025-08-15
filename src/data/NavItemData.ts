@@ -4,7 +4,7 @@ export const navItemData: NavItemProps[] = [
     icon: "ri:home-fill",
     link: "/home",
   },
-  
+
   {
     title: "How To Use",
     icon: "ri:question-fill",
@@ -21,12 +21,6 @@ export const navItemData: NavItemProps[] = [
         icon: "f7:arrow-left-right-square-fill",
         link: "/calculators/lintel",
       },
-      
     ],
-  },
-  {
-    title: "Contact Me",
-    icon: "ri:mail-fill",
-    link: "/contact-me",
   },
 ];

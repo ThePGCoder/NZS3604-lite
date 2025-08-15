@@ -7,22 +7,17 @@ interface LogoCompactProps {
   imageHeight: string | number;
 }
 
-const LogoCompact: React.FC<LogoCompactProps> = ({ size, imageHeight, display }) => {
+const LogoCompact: React.FC<LogoCompactProps> = ({
+  size,
+  imageHeight,
+  display,
+}) => {
   return (
     <>
-      <Box
-        filter="blur(6px)"
-        alignItems="center"
-        fontSize={size}
-        
-        display={display}
-      >
+      <Box alignItems="center" fontSize={size} display={display}>
         <Box fontWeight="bold">NZS3604</Box>
         <Box width="5px" />
-        <Image
-          src="/logos/standards-logo.png"
-          height={imageHeight}
-        ></Image>
+        <Image src="/logos/standards-logo.png" height={imageHeight}></Image>
       </Box>
     </>
   );
